@@ -32,7 +32,7 @@
           <img class="logo-shield" src="/logo.png?v=2" alt="Difesa Consumatore" width="56" height="56" />
           <div class="logo-text-wrap">
             <span class="logo-top">DIFESA</span>
-            <span class="logo-bottom">CONSUMATORE</span>
+            <span class="logo-bottom" aria-label="CONSUMATORE">${[..."CONSUMATORE"].map(letter => `<span aria-hidden="true">${letter}</span>`).join("")}</span>
           </div>
         </a>
         <button class="nav-hamburger" id="navHamburger" aria-label="Menu">

@@ -30,7 +30,9 @@ button,input,select,textarea{font:inherit}
 .nav-logo .logo-shield{width:46px;height:46px;object-fit:contain}
 .logo-text-wrap{display:flex;flex-direction:column;line-height:1}
 .nav-logo .logo-top{font-family:Georgia,serif;font-size:21px;font-weight:700;letter-spacing:.07em;color:var(--blue)}
+.nav-logo .logo-top:has(+ .logo-bottom > span){margin-right:-.07em}
 .nav-logo .logo-bottom{font-size:8px;font-weight:700;letter-spacing:.25em;color:#577086;margin-top:4px}
+.nav-logo .logo-bottom:has(> span){display:flex;justify-content:space-between;letter-spacing:0}
 .nav-links{display:flex;align-items:center;gap:5px;list-style:none}
 .nav-links a{display:block;padding:10px 13px;text-decoration:none;font-size:13px;font-weight:700;color:var(--blue);border-radius:4px}
 .nav-links a:hover,.nav-links a.active:not(.nav-cta){color:var(--blue-2);background:var(--sky-2)}
