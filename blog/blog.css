@@ -28,3 +28,12 @@
 .newsletter-success{background:#e9f7ef;color:#1e6b43!important;padding:10px 12px;margin:0!important;font-size:13px;font-weight:700}
 @media(max-width:980px){.newsletter-inner{grid-template-columns:1fr}}
 @media(max-width:660px){.newsletter-inner{display:grid}.newsletter-fields{grid-template-columns:1fr}.newsletter-fields input{border-right:1px solid #b8cad7;border-radius:4px}.newsletter-fields button{border-radius:4px}}
+
+/* Allinea il titolo e il testo sulla stessa colonna di lettura. */
+.article-hero-inner,.article-layout{max-width:920px}
+.article-layout{grid-template-columns:minmax(0,1fr)}
+@media(min-width:981px){
+  main:has(.article-aside) .article-hero-inner,.article-layout:has(.article-aside){max-width:var(--container)}
+  .article-layout:has(.article-aside){grid-template-columns:minmax(0,760px) 300px}
+  main:has(.article-aside) .article-hero h1,main:has(.article-aside) .article-deck{max-width:min(760px,calc(100% - 354px))}
+}
